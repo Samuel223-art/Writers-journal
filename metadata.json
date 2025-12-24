@@ -1,0 +1,8 @@
+{
+  "name": "Writers Journal",
+  "description": "A clean, native-feel note-taking application for writers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
